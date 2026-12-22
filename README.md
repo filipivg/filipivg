@@ -1,100 +1,91 @@
-Olá! Eu sou o Filipi Vieira
+# Olá, eu sou o Filipi! 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas | Backend | Python • Java • SQL
+Desenvolvedor de Software em formação, com base em lógica de programação, orientação a objetos e desenvolvimento de aplicações. Possuo experiência em projetos acadêmicos, organização de processos e utilização de sistemas corporativos. Atualmente, direciono meus estudos para desenvolvimento Backend, banco de dados e construção de soluções de software.
 
-Sou estudante de Análise e Desenvolvimento de Sistemas no SENAI FATESG, interessado principalmente em desenvolvimento Backend, banco de dados e construção de soluções de software.
+## 🚀 Sobre mim
 
-Tenho conhecimentos em programação, orientação a objetos, SQL, desenvolvimento de aplicações e integração de APIs. Também possuo contato com infraestrutura de TI, versionamento de código e metodologias ágeis.
+* 🎓 **Cursando Análise e Desenvolvimento de Sistemas** no SENAI FATESG (Previsão de conclusão: 11/2027).
+* 🎯 **Focado em desenvolvimento Backend**, com interesse em Python, Java, SQL e APIs.
+* 🌍 **Inglês Avançado** ([Certificado EF SET](https://cert.efset.org/en/GgUtys)).
+* 💼 **Em busca de estágio em TI**, principalmente em desenvolvimento de software, mas também aberto a suporte e infraestrutura.
 
-Atualmente, busco uma oportunidade de estágio na área de tecnologia para aplicar meus conhecimentos, desenvolver experiência profissional e evoluir como desenvolvedor.
+## 🛠 Tecnologias e Ferramentas
 
-Tecnologias e ferramentas
+* **Linguagens:** Java (Swing, POO), SQL, Python, JavaScript, HTML5 e CSS3.
+* **Backend e Banco de Dados:** Spring Boot, APIs REST, PostgreSQL.
+* **Ferramentas:** Git, GitHub, NetBeans, VS Code.
+* **Infraestrutura:** Windows Server (AD/GPO), VirtualBox, Cisco Packet Tracer.
+* **Dados e IA:** Excel, IA Generativa, OpenAI, Google Gemini e integração de APIs.
+* **Processos:** Engenharia de requisitos, documentação técnica e metodologias ágeis.
 
-Linguagens e desenvolvimento
+## 📈 Projetos em Destaque
 
-* Python
-* Java (POO e Swing)
-* SQL
-* HTML5 e CSS3
-
-Backend e banco de dados
-
-* APIs REST
-* Spring Boot
-* PostgreSQL
-* Integração de APIs
-
-Ferramentas
-
-* Git e GitHub
-* VS Code
-* NetBeans
-* Excel
-
-Infraestrutura
-
-* Windows Server
-* Active Directory e GPO
-* VirtualBox
-* Cisco Packet Tracer
-
-Projetos em destaque
-
-NexSite — Plataforma de avaliação de empresas
+### 🌐 [NexSite - Plataforma de Avaliação e Divulgação de Empresas](https://github.com/filipivg/NexSite)
 
 Projeto Integrador desenvolvido em equipe durante o curso de ADS.
 
-* Plataforma para cadastro e consulta de empresas.
-* Sistema de avaliações, comentários e categorias.
-* Desenvolvimento de aplicações integradas a banco de dados.
-* Trabalho colaborativo com Git e GitHub.
+* **Diferenciais:** Plataforma para descoberta de empresas, busca por categorias, filtros, cadastro de usuários e empresas e interfaces para avaliação e divulgação de negócios.
+* **Participação:** Desenvolvimento colaborativo com outros integrantes do projeto.
+* **Stack:** HTML5, CSS3 e JavaScript.
 
-Repositório: GustavoFDoutor/NexSite
+### 🚗 [AV-CAR 2.0 - Sistema de Gerenciamento de Veículos](https://github.com/filipivg/AV-CAR-2.0)
 
-AV-CAR — Sistema de gerenciamento de veículos
+Projeto acadêmico com foco em desenvolvimento de software e organização de código.
 
-Projeto acadêmico utilizando Spring Boot.
+* **Diferenciais:** Arquitetura organizada em camadas, utilização de padrões de projeto e separação de responsabilidades.
+* **Stack:** Java, Spring Boot e conceitos de orientação a objetos.
 
-* Desenvolvimento de aplicação Backend.
-* Organização em camadas (Model, DTO, Service, Mapper e Repository).
-* Integração com PostgreSQL.
-* Implementação de operações de gerenciamento de dados.
+### 🚛 [Projeto Integrador - GYNLOG](https://github.com/filipivg/projeto-integrador-faculdade)
 
-GYNLOG — Sistema de Gestão Logística e de Frotas
+Sistema de Gestão Logística e de Frotas desenvolvido como Projeto Integrador.
 
-Projeto Integrador desenvolvido em Java Swing.
+* **Diferenciais:** Desenvolvimento Java Swing com padrões POO, persistência híbrida (TXT/Excel) e gestão via metodologias ágeis.
+* **Stack:** Java, Swing, Excel e Git.
 
-* Aplicação de programação orientada a objetos.
-* Gerenciamento de veículos, movimentações e despesas.
-* Persistência de dados em arquivos TXT e integração com Excel.
-* Versionamento e documentação utilizando Git e GitHub.
+### 📅 [Personal Agenda System](https://github.com/Nomscodes/agenda-swing-layered-architecture)
 
-Experiência profissional
+Aplicação desktop com foco em padrões de projeto e organização de código.
 
-Transportadora Veronese — Jovem Aprendiz | SSMA
+* **Diferenciais:** Arquitetura estruturada no Modelo de Visão 4+1, garantindo separação de responsabilidades.
+* **Stack:** Java Swing e camada de persistência.
 
-* Utilização de sistema corporativo MaxTrack.
-* Verificação de informações operacionais e checklists.
-* Conferência do funcionamento de câmeras veiculares.
-* Organização de documentos e arquivos.
+### 💻 [Projeto ABAP](https://github.com/filipivg/projeto-abap)
+
+Repositório dedicado ao desenvolvimento e estudos na linguagem ABAP.
+
+* **Diferenciais:** Desenvolvimento de projeto de locação de veículos, trabalhando com lógica de programação e estruturação de processos no ecossistema SAP.
+* **Stack:** ABAP.
+
+## 💼 Experiência Profissional
+
+**Transportadora Veronese | Jovem Aprendiz - SSMA**
+
+* Utilização do sistema corporativo MaxTrack para consulta e verificação de informações operacionais.
+* Conferência de checklists e informações de motoristas.
+* Verificação do funcionamento de câmeras veiculares.
+* Organização de documentos e arquivos físicos.
 * Apoio aos colegas em demandas operacionais e problemas técnicos básicos de informática.
 
-Formação acadêmica
+**Experiência anterior: Auxiliar Geral em Cartório**
 
-Tecnologia em Análise e Desenvolvimento de Sistemas
-SENAI FATESG — Cursando
-Conclusão prevista: Novembro de 2027.
+* Atendimento ao público e orientação sobre processos.
+* Registro, consulta e atualização de informações em sistemas internos.
+* Organização, digitalização e arquivamento de documentos.
 
-Assistente de Desenvolvimento de Inteligência Artificial
-SENAI — Certificado.
+## 📫 Vamos nos conectar?
 
-Idiomas
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipi-vieira-giaconete-246ab3351/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/filipivg)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:filipivieiragiaconete@gmail.com)
 
-* Português: Nativo.
-* Inglês: Avançado — Certificação EF SET.
+📧 **E-mail:** [filipivieiragiaconete@gmail.com](mailto:filipivieiragiaconete@gmail.com)
 
-Contato
+🌍 **Inglês:** [Certificado EF SET - Avançado](https://cert.efset.org/en/GgUtys)
 
-* LinkedIn
-* GitHub
-* E-mail: filipivieiragiaconete@gmail.com
+📄 **Currículo:** [Baixar PDF (Atualizado 2026)](./curriculo_filipi_giaconete_2026.pdf)
+
+## 📊 Estatísticas
+
+![GitHub-Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=filipivg&show_icons=true&theme=dracula)
+
+![Top-Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=filipivg&layout=compact&theme=dracula)
