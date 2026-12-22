@@ -82,4 +82,4 @@ Repositório dedicado ao desenvolvimento e estudos na linguagem ABAP.
 
 🌍 **Inglês:** [Certificado EF SET - Avançado](https://cert.efset.org/en/GgUtys)
 
-📄 **Currículo:** [Baixar PDF (Atualizado 2026)](./curriculo_filipi_giaconete_2026.pdf)
+📄 **Currículo:** [Baixar PDF atualizado](./Filipi_Vieira_Giaconete_Curriculo_2026.pdf)
